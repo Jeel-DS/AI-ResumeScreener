@@ -1,0 +1,115 @@
+========================================================================
+                       AI-POWERED RESUME SCREENER
+                       Candidate Screening Report
+                     Generated: 2026-03-18 11:48:56
+========================================================================
+
+SUMMARY
+------------------------------------------------------------------------
+  Total Candidates  : 8
+  Shortlisted       : 2
+  Rejected          : 6
+  Average Score     : 50.5 / 100
+  Top Score         : 85.0
+
+SHORTLISTED CANDIDATES
+------------------------------------------------------------------------
+  Rank Name                      Email                          Score    Feedback
+  ----------------------------------------------------------------------
+  #1   Vikram Joshi              vikram.joshi@hotmail.com       85.0     Excellent match! Strongly recommend for interview.
+  #2   Meera Iyer                meera.iyer@gmail.com           78.8     Good match. Recommended for first-round interview.
+
+FULL RANKINGS
+------------------------------------------------------------------------
+
+  Rank #1  |  Vikram Joshi  |  Score: 85.0/100  |  SHORTLISTED
+  Email: vikram.joshi@hotmail.com  |  Phone: +91-8899001122
+  Experience: 7 yr(s)  |  Skills: 12 listed
+  Skills: python, sql, machine learning, deep learning, tensorflow, data analysis, tableau, skills, pandas, numpy, scikit, learn
+  Score Breakdown:
+    Keyword Matching (60%)              :  60.0
+    Experience Score (25%)              :  25.0
+    Education Score (15%)               :   0.0
+  Feedback: Excellent match! Strongly recommend for interview.
+  ----------------------------------------------------------------------
+
+  Rank #2  |  Meera Iyer  |  Score: 78.8/100  |  SHORTLISTED
+  Email: meera.iyer@gmail.com  |  Phone: +91-9876001234
+  Experience: 4 yr(s)  |  Skills: 12 listed
+  Skills: python, sql, machine learning, deep learning, tensorflow, pytorch, nlp, data analysis, communication, leadership, skills, research
+  Score Breakdown:
+    Keyword Matching (60%)              :  44.3
+    Experience Score (25%)              :  19.5
+    Education Score (15%)               :  15.0
+  Feedback: Good match. Recommended for first-round interview.
+  ----------------------------------------------------------------------
+
+  Rank #3  |  Priya Patel  |  Score: 55.2/100  |  Not Shortlisted
+  Email: priya.patel@yahoo.com  |  Phone: +91-8765432109
+  Experience: 6 yr(s)  |  Skills: 12 listed
+  Skills: java, python, javascript, sql, spring, spring boot, html, css, rest api, git, agile, skills
+  Score Breakdown:
+    Keyword Matching (60%)              :  23.5
+    Experience Score (25%)              :  23.5
+    Education Score (15%)               :   8.3
+  Feedback: Moderate match. Consider for screening call.
+  ----------------------------------------------------------------------
+
+  Rank #4  |  Sneha Desai  |  Score: 50.0/100  |  Not Shortlisted
+  Email: sneha.desai@gmail.com  |  Phone: +91-9988776655
+  Experience: 10 yr(s)  |  Skills: 16 listed
+  Skills: java, sql, redis, spring, spring boot, maven, rest api, microservices, docker, kubernetes, aws, git, jenkins, junit, skills, cicd
+  Score Breakdown:
+    Keyword Matching (60%)              :  13.0
+    Experience Score (25%)              :  25.0
+    Education Score (15%)               :  12.0
+  Feedback: Moderate match. Consider for screening call.
+  ----------------------------------------------------------------------
+
+  Rank #5  |  Arjun Sharma  |  Score: 46.3/100  |  Not Shortlisted
+  Email: arjun.sharma@gmail.com  |  Phone: +91-9876543210
+  Experience: 7 yr(s)  |  Skills: 14 listed
+  Skills: java, sql, mysql, spring, spring boot, maven, rest api, microservices, docker, kubernetes, aws, git, junit, skills
+  Score Breakdown:
+    Keyword Matching (60%)              :  13.0
+    Experience Score (25%)              :  25.0
+    Education Score (15%)               :   8.3
+  Feedback: Partial match. Missing key skills for Data Science Engineer.
+  ----------------------------------------------------------------------
+
+  Rank #6  |  Ananya Reddy  |  Score: 40.8/100  |  Not Shortlisted
+  Email: ananya.reddy@gmail.com  |  Phone: +91-9123456780
+  Experience: 4 yr(s)  |  Skills: 11 listed
+  Skills: java, sql, spring, spring boot, rest api, docker, git, agile, junit, communication, skills
+  Score Breakdown:
+    Keyword Matching (60%)              :  13.0
+    Experience Score (25%)              :  19.5
+    Education Score (15%)               :   8.3
+  Feedback: Partial match. Missing key skills for Data Science Engineer.
+  ----------------------------------------------------------------------
+
+  Rank #7  |  Rahul Mehta  |  Score: 26.5/100  |  Not Shortlisted
+  Email: rahul.mehta@outlook.com  |  Phone: +91-7654321098
+  Experience: 0 yr(s)  |  Skills: 9 listed
+  Skills: java, sql, html, css, git, data analysis, communication, teamwork, skills
+  Score Breakdown:
+    Keyword Matching (60%)              :  18.3
+    Experience Score (25%)              :   0.0
+    Education Score (15%)               :   8.3
+  Feedback: Poor match. Does not meet minimum requirements.
+  ----------------------------------------------------------------------
+
+  Rank #8  |  Karan Singh  |  Score: 21.1/100  |  Not Shortlisted
+  Email: karan.singh@email.com  |  Phone: +91-9001234567
+  Experience: 2 yr(s)  |  Skills: 10 listed
+  Skills: kotlin, swift, html, css, git, android, ios, teamwork, skills, firebase
+  Score Breakdown:
+    Keyword Matching (60%)              :   5.2
+    Experience Score (25%)              :  11.7
+    Education Score (15%)               :   4.2
+  Feedback: Poor match. Does not meet minimum requirements.
+  ----------------------------------------------------------------------
+
+========================================================================
+                             End of Report
+========================================================================

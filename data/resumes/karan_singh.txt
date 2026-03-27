@@ -1,0 +1,15 @@
+Karan Singh
+karan.singh@email.com
++91-9001234567
+
+Summary
+Mobile developer transitioning to backend development. Limited Java experience.
+
+Skills
+Android, Kotlin, Swift, iOS, Firebase, HTML, CSS, Git, Teamwork
+
+Education
+Diploma in Software Engineering - Government Polytechnic 2020
+
+Experience
+Mobile Developer at StartupXYZ  2020 - 2022

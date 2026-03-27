@@ -1,0 +1,16 @@
+Priya Patel
+priya.patel@yahoo.com
++91-8765432109
+
+Summary
+Full-stack developer with 3 years of experience in Java and Python development.
+
+Skills
+Java, Python, SQL, Spring Boot, REST API, HTML, CSS, JavaScript, Git, Agile
+
+Education
+B.Tech Computer Engineering - GTU Ahmedabad - 2021
+
+Experience
+Software Developer at HCL Technologies  2021 - Present
+Intern at Tata Consultancy Services  2020 - 2021

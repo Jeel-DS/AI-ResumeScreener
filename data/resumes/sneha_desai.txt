@@ -1,0 +1,17 @@
+Sneha Desai
+sneha.desai@gmail.com
++91-9988776655
+
+Summary
+Senior software architect with 8 years of experience specialising in cloud-native Java systems.
+
+Skills
+Java, Spring Boot, Microservices, Docker, Kubernetes, AWS, REST API, SQL, Redis, JUnit, Maven, Git, Jenkins, CI/CD
+
+Education
+M.Tech Computer Science - IIT Bombay - 2016
+
+Experience
+Software Architect at Amazon India  2020 - Present
+Senior Java Developer at SAP Labs  2018 - 2020
+Java Developer at Zensar Technologies  2016 - 2018

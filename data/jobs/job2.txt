@@ -1,0 +1,9 @@
+Job Title: Data Science Engineer
+Company: DataMinds Analytics
+
+Looking for a data-driven professional with strong ML background.
+
+Required Skills:
+Python, Machine Learning, SQL, TensorFlow, Data Analysis, Pandas, NumPy, Tableau
+
+3+ years of experience required.

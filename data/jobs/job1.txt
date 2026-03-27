@@ -1,0 +1,14 @@
+Job Title: Senior Java Developer
+Company: TechSolutions Pvt Ltd
+
+We are looking for an experienced Java developer to join our backend team.
+
+Required Skills:
+Java, Spring Boot, SQL, REST API, Docker, Git, Microservices, JUnit
+
+2+ years of experience required.
+
+Preferred Qualifications:
+- Experience with cloud platforms (AWS/Azure)
+- Knowledge of CI/CD pipelines
+- Good communication skills

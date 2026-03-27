@@ -1,0 +1,15 @@
+Ananya Reddy
+ananya.reddy@gmail.com
++91-9123456780
+
+Summary
+Backend Java developer with 2 years of experience and strong academic background.
+
+Skills
+Java, SQL, Spring Boot, REST API, Git, JUnit, Docker, Agile, Communication
+
+Education
+B.E Computer Science - BITS Pilani - 2022
+
+Experience
+Junior Java Developer at Mindtree  2022 - Present

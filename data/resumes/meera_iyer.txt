@@ -1,0 +1,17 @@
+Meera Iyer
+meera.iyer@gmail.com
++91-9876001234
+
+Summary
+PhD researcher with expertise in NLP and deep learning, looking to transition to industry.
+
+Skills
+Python, Machine Learning, Deep Learning, TensorFlow, NLP, PyTorch, SQL, Data Analysis, Research, Communication, Leadership
+
+Education
+PhD Computer Science - IISc Bangalore - 2023
+B.Tech Computer Science - VIT Vellore - 2018
+
+Experience
+Research Intern at Google AI  2022 - 2023
+Teaching Assistant at IISc  2019 - 2022

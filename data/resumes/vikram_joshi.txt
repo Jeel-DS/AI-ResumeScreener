@@ -1,0 +1,16 @@
+Vikram Joshi
+vikram.joshi@hotmail.com
++91-8899001122
+
+Summary
+Data scientist with 4 years of experience in machine learning and analytics.
+
+Skills
+Python, Machine Learning, Deep Learning, TensorFlow, SQL, Data Analysis, Pandas, NumPy, Tableau, Scikit-learn
+
+Education
+M.Sc Data Science - Pune University - 2020
+
+Experience
+Data Scientist at Deloitte  2020 - Present
+ML Intern at Analytics Vidhya  2019 - 2020
